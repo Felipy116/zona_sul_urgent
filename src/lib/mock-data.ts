@@ -1,4 +1,15 @@
-export const MOCK_ARTICLES = [
+export interface Article {
+  title: string;
+  slug: string;
+  category: string;
+  mainImage: string;
+  publishedAt: string;
+  isBreaking?: boolean;
+  videoUrl?: string;
+  sourceLink?: string;
+}
+
+export const MOCK_ARTICLES: Article[] = [
   {
     title: "Nova Notícia de Teste: Como gerenciar seu conteúdo no Zona Sul Urgente",
     slug: "nova-noticia-teste-guia",
@@ -6,6 +17,7 @@ export const MOCK_ARTICLES = [
     mainImage: "/images/landscape.png",
     publishedAt: new Date().toISOString(),
     isBreaking: false,
+    sourceLink: "https://www.instagram.com/zonasulurgente/",
   },
   {
     title: "Operação Policial na Rocinha: Trânsito Interrompido na Autoestrada Lagoa-Barra",
@@ -22,6 +34,7 @@ export const MOCK_ARTICLES = [
     category: "TRÂNSITO",
     mainImage: "/images/accident.png",
     publishedAt: new Date(Date.now() - 3600000).toISOString(),
+    isBreaking: false,
   },
   {
     title: "Nova iluminação em LED chega ao Jardim Botânico nesta semana",
@@ -29,6 +42,7 @@ export const MOCK_ARTICLES = [
     category: "COMUNIDADE",
     mainImage: "/images/landscape.png",
     publishedAt: new Date(Date.now() - 7200000).toISOString(),
+    isBreaking: false,
   },
   {
     title: "Feira de adoção de animais na Praça General Osório no próximo domingo",
@@ -36,6 +50,7 @@ export const MOCK_ARTICLES = [
     category: "EVENTOS",
     mainImage: "/images/landscape.png",
     publishedAt: new Date(Date.now() - 10800000).toISOString(),
+    isBreaking: false,
   },
   {
     title: "Interrupção programada de água em Copacabana para manutenção na rede",
@@ -43,6 +58,7 @@ export const MOCK_ARTICLES = [
     category: "UTILIDADE",
     mainImage: "/images/landscape.png",
     publishedAt: new Date(Date.now() - 14400000).toISOString(),
+    isBreaking: false,
   }
 ];
 
@@ -52,3 +68,4 @@ export const MOCK_TICKER = [
   "Previsão de chuva forte para o fim da tarde na Zona Sul",
   "VLT com operação normal no Centro e Porto Maravilha"
 ];
+
